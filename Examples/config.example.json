@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "dotNames": ["Nimbus"],
+  "profiles": [
+    {
+      "apps": {
+        "org.example.canvas": "Example Canvas",
+        "org.example.canvas.preview": "Example Canvas Preview"
+      },
+      "retryControls": true,
+      "aliases": {
+        "Add board": "New Board",
+        "Find cards": "Find",
+        "Open boards": "Boards"
+      },
+      "linkLabels": ["Boards", "Open boards"],
+      "searchFields": ["Find cards"],
+      "shortcuts": [
+        {"title": "Quit {app}", "menu": "{app}", "keys": "Cmd+Q", "source": "menu"},
+        {"title": "New Board", "menu": "File", "keys": "Cmd+N", "source": "menu"},
+        {"title": "Find", "menu": "Edit", "keys": "Cmd+F", "source": "menu"},
+        {"title": "Boards", "menu": "Sidebar", "keys": "Cmd+1"},
+        {"title": "Focus Canvas", "keys": "F6"}
+      ]
+    }
+  ]
+}

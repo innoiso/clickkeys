@@ -1,0 +1,754 @@
+# Bundle ID	App	Menu	Command	Shortcut	Source
+com.openai.codex	ChatGPT	ChatGPT	Settings…	⌘,	menu
+com.openai.codex	ChatGPT	ChatGPT	Hide ChatGPT	⌘H	menu
+com.openai.codex	ChatGPT	ChatGPT	Hide Others	⌥⌘H	menu
+com.openai.codex	ChatGPT	ChatGPT	Quit ChatGPT	⌘Q	menu
+com.openai.codex	ChatGPT	File	New Chat	⌘N	menu
+com.openai.codex	ChatGPT	File	New Temporary Chat	⇧⌘N	menu
+com.openai.codex	ChatGPT	File	Open Folder…	⌘O	menu
+com.openai.codex	ChatGPT	File	Close	⌘W	menu
+com.openai.codex	ChatGPT	Edit	Undo	⌘Z	menu
+com.openai.codex	ChatGPT	Edit	Redo	⇧⌘Z	menu
+com.openai.codex	ChatGPT	Edit	Cut	⌘X	menu
+com.openai.codex	ChatGPT	Edit	Copy	⌘C	menu
+com.openai.codex	ChatGPT	Edit	Paste	⌘V	menu
+com.openai.codex	ChatGPT	Edit	Paste and Match Style	⇧⌘V	menu
+com.openai.codex	ChatGPT	Edit	Select All	⌘A	menu
+com.openai.codex	ChatGPT	Edit	Emoji & Symbols	fnE	menu
+com.openai.codex	ChatGPT	View	Toggle Sidebar	⇧⌘S	menu
+com.openai.codex	ChatGPT	View	Open Terminal	⌃`	menu
+com.openai.codex	ChatGPT	View	Toggle navigation panel	⇧⌘E	menu
+com.openai.codex	ChatGPT	View	Switch between Chat and tabs	⌥⌘B	menu
+com.openai.codex	ChatGPT	View › Browser	New tab	⌘T	menu
+com.openai.codex	ChatGPT	View › Browser	Reload Browser Page	⌘R	menu
+com.openai.codex	ChatGPT	View	Find	⌘F	menu
+com.openai.codex	ChatGPT	View	Back	⌘[	menu
+com.openai.codex	ChatGPT	View	Forward	⌘]	menu
+com.openai.codex	ChatGPT	View	Previous Sidebar Item	⌥⌘[	menu
+com.openai.codex	ChatGPT	View	Next Sidebar Item	⌥⌘]	menu
+com.openai.codex	ChatGPT	View	Previous Tab	⇧⌘[	menu
+com.openai.codex	ChatGPT	View	Next Tab	⇧⌘]	menu
+com.openai.codex	ChatGPT	View	Zoom In	⌘+	menu
+com.openai.codex	ChatGPT	View	Zoom Out	⌘-	menu
+com.openai.codex	ChatGPT	View	Actual Size	⌘0	menu
+com.openai.codex	ChatGPT	Window	Fill	fn⌃F	menu
+com.openai.codex	ChatGPT	Window	Center	fn⌃C	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Left	fn⌃←	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Right	fn⌃→	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Top	fn⌃↑	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Bottom	fn⌃↓	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Left & Right	fn⌃⇧←	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Left & Quarters	fn⌃⌥⇧←	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Right & Left	fn⌃⇧→	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Right & Quarters	fn⌃⌥⇧→	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Top & Bottom	fn⌃⇧↑	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Top & Quarters	fn⌃⌥⇧↑	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Bottom & Top	fn⌃⇧↓	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Bottom & Quarters	fn⌃⌥⇧↓	menu
+com.openai.codex	ChatGPT	Window › Move & Resize	Return to Previous Size	fn⌃R	menu
+com.openai.codex	ChatGPT	Help	Keyboard Shortcuts	⌘/	menu
+com.openai.codex	ChatGPT	Sidebar threads	Go to Chat 1	⌃1	default
+com.openai.codex	ChatGPT	Sidebar threads	Go to Chat 2	⌃2	default
+com.openai.codex	ChatGPT	Sidebar threads	Go to Chat 3	⌃3	default
+com.openai.codex	ChatGPT	Sidebar threads	Go to Chat 4	⌃4	default
+com.openai.codex	ChatGPT	Sidebar threads	Go to Chat 5	⌃5	default
+com.openai.codex	ChatGPT	Sidebar threads	Go to Chat 6	⌃6	default
+com.openai.codex	ChatGPT	Sidebar threads	Go to Chat 7	⌃7	default
+com.openai.codex	ChatGPT	Sidebar threads	Go to Chat 8	⌃8	default
+com.openai.codex	ChatGPT	Sidebar threads	Go to Chat 9	⌃9	default
+com.openai.codex	ChatGPT	Recent threads	Go to Recent Chat 1	⌥⌘1	default
+com.openai.codex	ChatGPT	Recent threads	Go to Recent Chat 2	⌥⌘2	default
+com.openai.codex	ChatGPT	Recent threads	Go to Recent Chat 3	⌥⌘3	default
+com.openai.codex	ChatGPT	Recent threads	Go to Recent Chat 4	⌥⌘4	default
+com.openai.codex	ChatGPT	Recent threads	Go to Recent Chat 5	⌥⌘5	default
+com.openai.codex	ChatGPT	Recent threads	Go to Recent Chat 6	⌥⌘6	default
+com.openai.codex	ChatGPT	Tabs	Focus Tab 1	⌘1	default
+com.openai.codex	ChatGPT	Tabs	Focus Tab 2	⌘2	default
+com.openai.codex	ChatGPT	Tabs	Focus Tab 3	⌘3	default
+com.openai.codex	ChatGPT	Tabs	Focus Tab 4	⌘4	default
+com.openai.codex	ChatGPT	Tabs	Focus Tab 5	⌘5	default
+com.openai.codex	ChatGPT	Tabs	Focus Tab 6	⌘6	default
+com.openai.codex	ChatGPT	Tabs	Focus Tab 7	⌘7	default
+com.openai.codex	ChatGPT	Tabs	Focus Tab 8	⌘8	default
+com.openai.codex	ChatGPT	Tabs	Focus Tab 9	⌘9	default
+com.openai.codex	ChatGPT	My Dot	Open My Dot	⌘.	default
+com.openai.codex	ChatGPT	Right panel	Show Tabs	⇧⌘B	default
+com.openai.codex	ChatGPT	Right panel	Hide Tabs	⇧⌘B	default
+com.anthropic.claudefordesktop	Claude	Claude	Settings…	⌘,	menu
+com.anthropic.claudefordesktop	Claude	Claude	Hide Claude	⌘H	menu
+com.anthropic.claudefordesktop	Claude	Claude	Hide Others	⌥⌘H	menu
+com.anthropic.claudefordesktop	Claude	Claude	Quit Claude	⌘Q	menu
+com.anthropic.claudefordesktop	Claude	File	New Session	⌘N	menu
+com.anthropic.claudefordesktop	Claude	File	New Window	⌥⌘N	menu
+com.anthropic.claudefordesktop	Claude	File	Open File…	⌘O	menu
+com.anthropic.claudefordesktop	Claude	File	Open Folder…	⇧⌘O	menu
+com.anthropic.claudefordesktop	Claude	File	Reopen Closed Session	⇧⌘T	menu
+com.anthropic.claudefordesktop	Claude	File	Close Session	⌘W	menu
+com.anthropic.claudefordesktop	Claude	File	Close Window	⇧⌘W	menu
+com.anthropic.claudefordesktop	Claude	File	Close All	⌥⇧⌘W	menu
+com.anthropic.claudefordesktop	Claude	Edit	Undo	⌘Z	menu
+com.anthropic.claudefordesktop	Claude	Edit	Redo	⇧⌘Z	menu
+com.anthropic.claudefordesktop	Claude	Edit	Cut	⌘X	menu
+com.anthropic.claudefordesktop	Claude	Edit	Copy	⌘C	menu
+com.anthropic.claudefordesktop	Claude	Edit	Paste	⌘V	menu
+com.anthropic.claudefordesktop	Claude	Edit	Paste and Match Style	⌥⇧⌘V	menu
+com.anthropic.claudefordesktop	Claude	Edit	Select All	⌘A	menu
+com.anthropic.claudefordesktop	Claude	Edit › Find	Find…	⌘F	menu
+com.anthropic.claudefordesktop	Claude	Edit › Find	Find Next	⌘G	menu
+com.anthropic.claudefordesktop	Claude	Edit › Find	Find Previous	⇧⌘G	menu
+com.anthropic.claudefordesktop	Claude	Edit	Emoji & Symbols	fnE	menu
+com.anthropic.claudefordesktop	Claude	View	Command Palette…	⌘K	menu
+com.anthropic.claudefordesktop	Claude	View	Hide Sidebar	⌘B	menu
+com.anthropic.claudefordesktop	Claude	View	Show Side Panel	⌘.	menu
+com.anthropic.claudefordesktop	Claude	View	Show Changes	⇧⌘D	menu
+com.anthropic.claudefordesktop	Claude	View	Show Browser	⇧⌘B	menu
+com.anthropic.claudefordesktop	Claude	View	Show Files	⇧⌘F	menu
+com.anthropic.claudefordesktop	Claude	View	Show Terminal	⌘J	menu
+com.anthropic.claudefordesktop	Claude	View	Show Side Chat	⌘;	menu
+com.anthropic.claudefordesktop	Claude	View	Close Pane	⌘\	menu
+com.anthropic.claudefordesktop	Claude	View › Split View	New Session on the Right	⌃⌘\	menu
+com.anthropic.claudefordesktop	Claude	View › Split View	New Session Below	⌃⌘-	menu
+com.anthropic.claudefordesktop	Claude	View › Split View	Focus Next Split View	⌃]	menu
+com.anthropic.claudefordesktop	Claude	View › Split View	Focus Previous Split View	⌃[	menu
+com.anthropic.claudefordesktop	Claude	View › Split View	Close Split View	⌃⌘W	menu
+com.anthropic.claudefordesktop	Claude	View	Actual Size	⌘0	menu
+com.anthropic.claudefordesktop	Claude	View	Zoom In	⌘+	menu
+com.anthropic.claudefordesktop	Claude	View	Zoom Out	⌘-	menu
+com.anthropic.claudefordesktop	Claude	View	Reload	⌘R	menu
+com.anthropic.claudefordesktop	Claude	View	Enter Full Screen	⌃⌘F	menu
+com.anthropic.claudefordesktop	Claude	Go	Back	⌘[	menu
+com.anthropic.claudefordesktop	Claude	Go	Forward	⌘]	menu
+com.anthropic.claudefordesktop	Claude	Go	Previous Session	⇧⌘[	menu
+com.anthropic.claudefordesktop	Claude	Go	Next Session	⇧⌘]	menu
+com.anthropic.claudefordesktop	Claude	Go	Next Waiting Session	⇧⌘J	menu
+com.anthropic.claudefordesktop	Claude	Go	Search…	⇧⌘K	menu
+com.anthropic.claudefordesktop	Claude	Window	Fill	fn⌃F	menu
+com.anthropic.claudefordesktop	Claude	Window	Center	fn⌃C	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Left	fn⌃←	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Right	fn⌃→	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Top	fn⌃↑	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Bottom	fn⌃↓	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Left & Right	fn⌃⇧←	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Left & Quarters	fn⌃⌥⇧←	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Right & Left	fn⌃⇧→	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Right & Quarters	fn⌃⌥⇧→	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Top & Bottom	fn⌃⇧↑	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Top & Quarters	fn⌃⌥⇧↑	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Bottom & Top	fn⌃⇧↓	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Bottom & Quarters	fn⌃⌥⇧↓	menu
+com.anthropic.claudefordesktop	Claude	Window › Move & Resize	Return to Previous Size	fn⌃R	menu
+com.anthropic.claudefordesktop	Claude	Help	Keyboard Shortcuts	⌘/	menu
+com.apple.finder	Finder	Finder	Settings…	⌘,	menu
+com.apple.finder	Finder	Finder	Empty Trash…	⇧⌘⌫	menu
+com.apple.finder	Finder	Finder	Empty Trash	⌥⇧⌘⌫	menu
+com.apple.finder	Finder	Finder	Hide Finder	⌘H	menu
+com.apple.finder	Finder	Finder	Hide Others	⌥⌘H	menu
+com.apple.finder	Finder	File	New Finder Window	⌘N	menu
+com.apple.finder	Finder	File	New Folder	⇧⌘N	menu
+com.apple.finder	Finder	File	New Folder with Selection	⌃⌘N	menu
+com.apple.finder	Finder	File	New Tab	⌘T	menu
+com.apple.finder	Finder	File	Open	⌘O	menu
+com.apple.finder	Finder	File	Open in New Tab	⌃⌘O	menu
+com.apple.finder	Finder	File	Open and Close Window	⌥⌘O	menu
+com.apple.finder	Finder	File	Close Window	⌘W	menu
+com.apple.finder	Finder	File	Close All	⌥⌘W	menu
+com.apple.finder	Finder	File	Get Info	⌘I	menu
+com.apple.finder	Finder	File	Show Inspector	⌥⌘I	menu
+com.apple.finder	Finder	File	Get Summary Info	⌃⌘I	menu
+com.apple.finder	Finder	File	Duplicate	⌘D	menu
+com.apple.finder	Finder	File	Duplicate Exactly	⌥⇧⌘D	menu
+com.apple.finder	Finder	File	Make Alias	⌃⌘A	menu
+com.apple.finder	Finder	File	Quick Look	⌘Y	menu
+com.apple.finder	Finder	File	Slideshow	⌥⌘Y	menu
+com.apple.finder	Finder	File	Print	⌘P	menu
+com.apple.finder	Finder	File	Show Original	⌘R	menu
+com.apple.finder	Finder	File	Add to Sidebar	⌃⌘T	menu
+com.apple.finder	Finder	File	Add to Dock	⌃⇧⌘T	menu
+com.apple.finder	Finder	File	Move to Trash	⌘⌫	menu
+com.apple.finder	Finder	File	Delete Immediately…	⌥⌘⌫	menu
+com.apple.finder	Finder	File	Eject	⌘E	menu
+com.apple.finder	Finder	File	Eject	⌃⌘E	menu
+com.apple.finder	Finder	File	Eject	⌥⌘E	menu
+com.apple.finder	Finder	File	Find	⌘F	menu
+com.apple.finder	Finder	File	Find by Name…	⌃⇧⌘F	menu
+com.apple.finder	Finder	Edit	Undo	⌘Z	menu
+com.apple.finder	Finder	Edit	Redo	⇧⌘Z	menu
+com.apple.finder	Finder	Edit	Cut	⌘X	menu
+com.apple.finder	Finder	Edit	Copy	⌘C	menu
+com.apple.finder	Finder	Edit	Copy as Pathname	⌥⌘C	menu
+com.apple.finder	Finder	Edit	Copy as Link	⌃⌥⌘C	menu
+com.apple.finder	Finder	Edit	Paste	⌘V	menu
+com.apple.finder	Finder	Edit	Move Item Here	⌥⌘V	menu
+com.apple.finder	Finder	Edit	Paste Item Exactly	⌥⇧⌘V	menu
+com.apple.finder	Finder	Edit	Select All	⌘A	menu
+com.apple.finder	Finder	Edit	Deselect All	⌥⌘A	menu
+com.apple.finder	Finder	Edit	Start Dictation	🎤	menu
+com.apple.finder	Finder	Edit	Emoji & Symbols	fnE	menu
+com.apple.finder	Finder	View	as Icons	⌘1	menu
+com.apple.finder	Finder	View	as List	⌘2	menu
+com.apple.finder	Finder	View	as Columns	⌘3	menu
+com.apple.finder	Finder	View	as Gallery	⌘4	menu
+com.apple.finder	Finder	View	Use Groups	⌃⌘0	menu
+com.apple.finder	Finder	View › Sort By	Name	⌃⌥⌘1	menu
+com.apple.finder	Finder	View › Sort By	Kind	⌃⌥⌘2	menu
+com.apple.finder	Finder	View › Sort By	Date Last Opened	⌃⌥⌘3	menu
+com.apple.finder	Finder	View › Sort By	Date Added	⌃⌥⌘4	menu
+com.apple.finder	Finder	View › Sort By	Date Modified	⌃⌥⌘5	menu
+com.apple.finder	Finder	View › Sort By	Size	⌃⌥⌘6	menu
+com.apple.finder	Finder	View › Sort By	Tags	⌃⌥⌘7	menu
+com.apple.finder	Finder	View › Clean Up By	Name	⌥⌘1	menu
+com.apple.finder	Finder	View › Clean Up By	Kind	⌥⌘2	menu
+com.apple.finder	Finder	View › Clean Up By	Date Modified	⌥⌘5	menu
+com.apple.finder	Finder	View › Clean Up By	Size	⌥⌘6	menu
+com.apple.finder	Finder	View › Clean Up By	Tags	⌥⌘7	menu
+com.apple.finder	Finder	View	Hide Tab Bar	⇧⌘T	menu
+com.apple.finder	Finder	View	Show All Tabs	⇧⌘\	menu
+com.apple.finder	Finder	View	Hide Sidebar	⌃⌘S	menu
+com.apple.finder	Finder	View	Hide Preview	⇧⌘P	menu
+com.apple.finder	Finder	View	Hide Toolbar	⌥⌘T	menu
+com.apple.finder	Finder	View	Hide Path Bar	⌥⌘P	menu
+com.apple.finder	Finder	View	Show Status Bar	⌘/	menu
+com.apple.finder	Finder	View	Show View Options	⌘J	menu
+com.apple.finder	Finder	View	Enter Full Screen	fnF	menu
+com.apple.finder	Finder	Go	Back	⌘[	menu
+com.apple.finder	Finder	Go	Forward	⌘]	menu
+com.apple.finder	Finder	Go	Enclosing Folder	⌘↑	menu
+com.apple.finder	Finder	Go	Enclosing Folder	⌥⌘↑	menu
+com.apple.finder	Finder	Go	Enclosing Folder in New Window	⌃⌘↑	menu
+com.apple.finder	Finder	Go	Select Startup Disk	⇧⌘↑	menu
+com.apple.finder	Finder	Go	Documents	⇧⌘O	menu
+com.apple.finder	Finder	Go	Desktop	⇧⌘D	menu
+com.apple.finder	Finder	Go	Downloads	⌥⌘L	menu
+com.apple.finder	Finder	Go	Home	⇧⌘H	menu
+com.apple.finder	Finder	Go	Library	⇧⌘L	menu
+com.apple.finder	Finder	Go	Computer	⇧⌘C	menu
+com.apple.finder	Finder	Go	AirDrop	⇧⌘R	menu
+com.apple.finder	Finder	Go	Network	⇧⌘K	menu
+com.apple.finder	Finder	Go	iCloud Drive	⇧⌘I	menu
+com.apple.finder	Finder	Go	Shared	⇧⌘S	menu
+com.apple.finder	Finder	Go	Applications	⇧⌘A	menu
+com.apple.finder	Finder	Go	Utilities	⇧⌘U	menu
+com.apple.finder	Finder	Go	Go to Folder…	⇧⌘G	menu
+com.apple.finder	Finder	Go	Connect to Server…	⌘K	menu
+com.apple.finder	Finder	Window	Fill	fn⌃F	menu
+com.apple.finder	Finder	Window	Center	fn⌃C	menu
+com.apple.finder	Finder	Window › Move & Resize	Left	fn⌃←	menu
+com.apple.finder	Finder	Window › Move & Resize	Right	fn⌃→	menu
+com.apple.finder	Finder	Window › Move & Resize	Top	fn⌃↑	menu
+com.apple.finder	Finder	Window › Move & Resize	Bottom	fn⌃↓	menu
+com.apple.finder	Finder	Window › Move & Resize	Left & Right	fn⌃⇧←	menu
+com.apple.finder	Finder	Window › Move & Resize	Left & Quarters	fn⌃⌥⇧←	menu
+com.apple.finder	Finder	Window › Move & Resize	Right & Left	fn⌃⇧→	menu
+com.apple.finder	Finder	Window › Move & Resize	Right & Quarters	fn⌃⌥⇧→	menu
+com.apple.finder	Finder	Window › Move & Resize	Top & Bottom	fn⌃⇧↑	menu
+com.apple.finder	Finder	Window › Move & Resize	Top & Quarters	fn⌃⌥⇧↑	menu
+com.apple.finder	Finder	Window › Move & Resize	Bottom & Top	fn⌃⇧↓	menu
+com.apple.finder	Finder	Window › Move & Resize	Bottom & Quarters	fn⌃⌥⇧↓	menu
+com.apple.finder	Finder	Window › Move & Resize	Return to Previous Size	fn⌃R	menu
+com.apple.finder	Finder	Window	Cycle Through Windows	⌘`	menu
+com.apple.finder	Finder	Window	Show Previous Tab	⌃⇧⇥	menu
+com.apple.finder	Finder	Window	Show Next Tab	⌃⇥	menu
+com.apple.finder	Finder	Go	Recents	⇧⌘F	menu
+com.google.Chrome	Google Chrome	Chrome	Settings…	⌘,	menu
+com.google.Chrome	Google Chrome	Chrome	Delete Browsing Data…	⇧⌘⌫	menu
+com.google.Chrome	Google Chrome	Chrome	Hide Google Chrome	⌘H	menu
+com.google.Chrome	Google Chrome	Chrome	Hide Others	⌥⌘H	menu
+com.google.Chrome	Google Chrome	Chrome	Quit Google Chrome	⌘Q	menu
+com.google.Chrome	Google Chrome	File	New Tab	⌘T	menu
+com.google.Chrome	Google Chrome	File	New Window	⌘N	menu
+com.google.Chrome	Google Chrome	File	New Incognito Window	⇧⌘N	menu
+com.google.Chrome	Google Chrome	File	Reopen Closed Tab	⇧⌘T	menu
+com.google.Chrome	Google Chrome	File	Open File…	⌘O	menu
+com.google.Chrome	Google Chrome	File	Open Location…	⌘L	menu
+com.google.Chrome	Google Chrome	File	Close All	⌥⇧⌘W	menu
+com.google.Chrome	Google Chrome	File	Close Window	⌘W	menu
+com.google.Chrome	Google Chrome	File	Save Page As…	⌘S	menu
+com.google.Chrome	Google Chrome	File	Print…	⌘P	menu
+com.google.Chrome	Google Chrome	File	Print Using System Dialog…	⌥⌘P	menu
+com.google.Chrome	Google Chrome	Edit	Undo	⌘Z	menu
+com.google.Chrome	Google Chrome	Edit	Redo	⇧⌘Z	menu
+com.google.Chrome	Google Chrome	Edit	Cut	⌘X	menu
+com.google.Chrome	Google Chrome	Edit	Copy	⌘C	menu
+com.google.Chrome	Google Chrome	Edit	Paste	⌘V	menu
+com.google.Chrome	Google Chrome	Edit	Paste and Match Style	⇧⌘V	menu
+com.google.Chrome	Google Chrome	Edit	Paste and Match Style	⌥⇧⌘V	menu
+com.google.Chrome	Google Chrome	Edit	Select All	⌘A	menu
+com.google.Chrome	Google Chrome	Edit › Find	Search the Web…	⌥⌘F	menu
+com.google.Chrome	Google Chrome	Edit › Find	Find…	⌘F	menu
+com.google.Chrome	Google Chrome	Edit › Find	Find Next	⌘G	menu
+com.google.Chrome	Google Chrome	Edit › Find	Find Previous	⇧⌘G	menu
+com.google.Chrome	Google Chrome	Edit › Find	Use Selection for Find	⌘E	menu
+com.google.Chrome	Google Chrome	Edit › Find	Jump to Selection	⌘J	menu
+com.google.Chrome	Google Chrome	Edit › Spelling and Grammar	Show Spelling and Grammar	⌘:	menu
+com.google.Chrome	Google Chrome	Edit › Spelling and Grammar	Check Document Now	⌘;	menu
+com.google.Chrome	Google Chrome	Edit	Emoji & Symbols	fnE	menu
+com.google.Chrome	Google Chrome	View	Always Show Bookmarks Bar	⇧⌘B	menu
+com.google.Chrome	Google Chrome	View	Always Show Toolbar in Full Screen	⇧⌘F	menu
+com.google.Chrome	Google Chrome	View	Stop	⌘.	menu
+com.google.Chrome	Google Chrome	View	Reload This Page	⌘R	menu
+com.google.Chrome	Google Chrome	View	Force Reload This Page	⇧⌘R	menu
+com.google.Chrome	Google Chrome	View	Enter Full Screen	fn⌃⌘F	menu
+com.google.Chrome	Google Chrome	View	Enter Full Screen	fnF	menu
+com.google.Chrome	Google Chrome	View	Actual Size	⌘0	menu
+com.google.Chrome	Google Chrome	View	Zoom In	⌘+	menu
+com.google.Chrome	Google Chrome	View	Zoom Out	⌘-	menu
+com.google.Chrome	Google Chrome	View › Developer	View Source	⌥⌘U	menu
+com.google.Chrome	Google Chrome	View › Developer	Developer Tools	⌥⌘I	menu
+com.google.Chrome	Google Chrome	View › Developer	Inspect Elements	⌥⌘C	menu
+com.google.Chrome	Google Chrome	View › Developer	JavaScript Console	⌥⌘J	menu
+com.google.Chrome	Google Chrome	History	Home	⇧⌘H	menu
+com.google.Chrome	Google Chrome	History	Back	⌘[	menu
+com.google.Chrome	Google Chrome	History	Forward	⌘]	menu
+com.google.Chrome	Google Chrome	History	Show Full History	⌘Y	menu
+com.google.Chrome	Google Chrome	Tab	Select Next Tab	⌃⇥	menu
+com.google.Chrome	Google Chrome	Tab	Select Previous Tab	⌃⇧⇥	menu
+com.google.Chrome	Google Chrome	Tab	Add Tab to New Split View	⌥⌘N	menu
+com.google.Chrome	Google Chrome	Tab	Search Tabs…	⇧⌘A	menu
+com.google.Chrome	Google Chrome	Window	Fill	fn⌃F	menu
+com.google.Chrome	Google Chrome	Window	Center	fn⌃C	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Left	fn⌃←	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Right	fn⌃→	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Top	fn⌃↑	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Bottom	fn⌃↓	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Left & Right	fn⌃⇧←	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Left & Quarters	fn⌃⌥⇧←	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Right & Left	fn⌃⇧→	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Right & Quarters	fn⌃⌥⇧→	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Top & Bottom	fn⌃⇧↑	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Top & Quarters	fn⌃⌥⇧↑	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Bottom & Top	fn⌃⇧↓	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Bottom & Quarters	fn⌃⌥⇧↓	menu
+com.google.Chrome	Google Chrome	Window › Move & Resize	Return to Previous Size	fn⌃R	menu
+com.google.Chrome	Google Chrome	Window	Downloads	⇧⌘J	menu
+com.google.Chrome	Google Chrome	Help	Report an Issue…	⌥⇧⌘I	menu
+com.google.Chrome	Google Chrome	App shortcuts	Close Tab	⌘W	default
+com.google.Chrome	Google Chrome	App shortcuts	Select Last Tab	⌘9	default
+com.google.Chrome	Google Chrome	App shortcuts	Select Tab 1	⌘1	default
+com.google.Chrome	Google Chrome	App shortcuts	Select Tab 2	⌘2	default
+com.google.Chrome	Google Chrome	App shortcuts	Select Tab 3	⌘3	default
+com.google.Chrome	Google Chrome	App shortcuts	Select Tab 4	⌘4	default
+com.google.Chrome	Google Chrome	App shortcuts	Select Tab 5	⌘5	default
+com.google.Chrome	Google Chrome	App shortcuts	Select Tab 6	⌘6	default
+com.google.Chrome	Google Chrome	App shortcuts	Select Tab 7	⌘7	default
+com.google.Chrome	Google Chrome	App shortcuts	Select Tab 8	⌘8	default
+com.google.Chrome	Google Chrome	Bookmarks	Open Bookmarks Manager	⌥⌘B	menu
+com.google.Chrome	Google Chrome	Bookmarks	Bookmark This Tab…	⌘D	menu
+com.google.Chrome	Google Chrome	Bookmarks	Bookmark All Tabs…	⇧⌘D	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Karabiner-Elements	Hide Karabiner-Elements	⌘H	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Karabiner-Elements	Hide Others	⌥⌘H	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Karabiner-Elements	Quit Karabiner-Elements	⌘Q	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Karabiner-Elements	Quit and Keep Windows	⌥⌘Q	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Edit	Undo	⌘Z	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Edit	Redo	⇧⌘Z	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Edit	Cut	⌘X	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Edit	Copy	⌘C	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Edit	Paste	⌘V	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Edit	Select All	⌘A	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Edit › Find	Find…	⌘F	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Edit › Find	Find Next	⌘G	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Edit › Find	Find Previous	⇧⌘G	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Edit	Emoji & Symbols	fnE	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	View	Enter Full Screen	fnF	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window	Close	⌘W	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window	Close All	⌥⌘W	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window	Fill	fn⌃F	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window	Center	fn⌃C	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Left	fn⌃←	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Right	fn⌃→	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Top	fn⌃↑	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Bottom	fn⌃↓	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Left & Right	fn⌃⇧←	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Left & Quarters	fn⌃⌥⇧←	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Right & Left	fn⌃⇧→	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Right & Quarters	fn⌃⌥⇧→	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Top & Bottom	fn⌃⇧↑	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Top & Quarters	fn⌃⌥⇧↑	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Bottom & Top	fn⌃⇧↓	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Bottom & Quarters	fn⌃⌥⇧↓	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Window › Move & Resize	Return to Previous Size	fn⌃R	menu
+org.pqrs.Karabiner-Elements.Settings	Karabiner-Elements	Help	Karabiner-Elements Help	⌘?	menu
+com.microsoft.Outlook	Microsoft Outlook	View	Previous	⌃[	menu
+com.microsoft.Outlook	Microsoft Outlook	View	Next	⌃]	menu
+com.microsoft.Outlook	Microsoft Outlook	View	Previous Pane	⌃⇧[	menu
+com.microsoft.Outlook	Microsoft Outlook	View	Next Pane	⌃⇧]	menu
+com.microsoft.Outlook	Microsoft Outlook	View › Go To	Mail	⌘1	menu
+com.microsoft.Outlook	Microsoft Outlook	View › Go To	Calendar	⌘2	menu
+com.microsoft.Outlook	Microsoft Outlook	View › Go To	Copilot	⌘3	menu
+com.microsoft.Outlook	Microsoft Outlook	View › Go To	Favorites	⌘5	menu
+com.microsoft.Outlook	Microsoft Outlook	View › Go To	To Do	⌘6	menu
+com.microsoft.Outlook	Microsoft Outlook	View › Go To	Org Explorer	⌘7	menu
+com.microsoft.Outlook	Microsoft Outlook	View › Go To	OneDrive	⌘8	menu
+com.microsoft.Outlook	Microsoft Outlook	View	Go to Copilot	⌃⌘I	menu
+com.microsoft.Outlook	Microsoft Outlook	View	Switch to Focused	⇧⌘,	menu
+com.microsoft.Outlook	Microsoft Outlook	View	Switch to Other	⇧⌘.	menu
+com.microsoft.Outlook	Microsoft Outlook	View › Reading Pane	Right	⌘\	menu
+com.microsoft.Outlook	Microsoft Outlook	View › Reading Pane	Below	⇧⌘\	menu
+com.microsoft.Outlook	Microsoft Outlook	View › Reading Pane	Hidden	⌥⌘\	menu
+com.microsoft.Outlook	Microsoft Outlook	View	Sidebar	⇧⌘[	menu
+com.microsoft.Outlook	Microsoft Outlook	View	Task Pane	⇧⌘]	menu
+com.microsoft.Outlook	Microsoft Outlook	View	Enter Full Screen	⌃⌘F	menu
+com.microsoft.Outlook	Microsoft Outlook	Message	React	⌃⌘R	menu
+com.microsoft.Outlook	Microsoft Outlook	Message	Reply	⌘R	menu
+com.microsoft.Outlook	Microsoft Outlook	Message	Reply All	⇧⌘R	menu
+com.microsoft.Outlook	Microsoft Outlook	Message	Forward	⌘J	menu
+com.microsoft.Outlook	Microsoft Outlook	Message	Forward as Attachment	⌃⌘J	menu
+com.microsoft.Outlook	Microsoft Outlook	Message	Mark All as Read	⌥⌘T	menu
+com.microsoft.Outlook	Microsoft Outlook	Message	Move to Focused	⌥F	menu
+com.microsoft.Outlook	Microsoft Outlook	Message	Always Move to Focused	⌥⇧F	menu
+com.microsoft.Outlook	Microsoft Outlook	Message › Report	Report Junk	⇧⌘J	menu
+com.microsoft.Outlook	Microsoft Outlook	Message	Archive	⌃E	menu
+com.microsoft.Outlook	Microsoft Outlook	Message	Ignore Conversation	⌃⌫	menu
+com.microsoft.Outlook	Microsoft Outlook	Message › Move	Choose Folder...	⇧⌘M	menu
+com.microsoft.Outlook	Microsoft Outlook	Message › Move	Copy to Folder...	⇧⌘C	menu
+com.microsoft.Outlook	Microsoft Outlook	Format	Font...	⌘D	menu
+com.microsoft.Outlook	Microsoft Outlook	Format	Increase Font Size	⌘+	menu
+com.microsoft.Outlook	Microsoft Outlook	Format	Decrease Font Size	⌘-	menu
+com.microsoft.Outlook	Microsoft Outlook	Format › Alignment	Left	⌥⌘L	menu
+com.microsoft.Outlook	Microsoft Outlook	Format › Alignment	Centered	⌘|	menu
+com.microsoft.Outlook	Microsoft Outlook	Format › Alignment	Right	⌥⌘R	menu
+com.microsoft.Outlook	Microsoft Outlook	Format	Increase Indent	⌘]	menu
+com.microsoft.Outlook	Microsoft Outlook	Format	Decrease Indent	⌘[	menu
+com.microsoft.Outlook	Microsoft Outlook	Format	Hyperlink...	⌘K	menu
+com.microsoft.Outlook	Microsoft Outlook	Format	Edit Alt Text...	⇧⌘2	menu
+com.microsoft.Outlook	Microsoft Outlook	Format	Format Picture...	⇧⌘1	menu
+com.microsoft.Outlook	Microsoft Outlook	Format	Zoom	⌃⌘Z	menu
+com.microsoft.Outlook	Microsoft Outlook	Tools	Sync	⌃⌘K	menu
+com.microsoft.Outlook	Microsoft Outlook	Tools	Keyboard Shortcuts	⌘.	menu
+com.microsoft.Outlook	Microsoft Outlook	Window	Fill	fn⌃F	menu
+com.microsoft.Outlook	Microsoft Outlook	Window	Center	fn⌃C	menu
+com.microsoft.Outlook	Microsoft Outlook	Window	Enter Full Screen	fnF	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Left	fn⌃←	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Right	fn⌃→	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Top	fn⌃↑	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Bottom	fn⌃↓	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Left & Right	fn⌃⇧←	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Left & Quarters	fn⌃⌥⇧←	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Right & Left	fn⌃⇧→	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Right & Quarters	fn⌃⌥⇧→	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Top & Bottom	fn⌃⇧↑	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Top & Quarters	fn⌃⌥⇧↑	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Bottom & Top	fn⌃⇧↓	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Bottom & Quarters	fn⌃⌥⇧↓	menu
+com.microsoft.Outlook	Microsoft Outlook	Window › Move & Resize	Return to Previous Size	fn⌃R	menu
+com.microsoft.Outlook	Microsoft Outlook	Window	Reminders	⌘9	menu
+com.microsoft.Outlook	Microsoft Outlook	App shortcuts	New Mail	⌘N	default
+com.microsoft.Outlook	Microsoft Outlook	App shortcuts	New Event	⌘N	default
+com.microsoft.Outlook	Microsoft Outlook	App shortcuts	Send	⌘↩	default
+com.microsoft.Outlook	Microsoft Outlook	App shortcuts	Search Current Folder	⌥⌘F	default
+com.microsoft.Outlook	Microsoft Outlook	App shortcuts	Attach File	⌘E	default
+com.microsoft.Outlook	Microsoft Outlook	Outlook	Settings…	⌘,	menu
+com.microsoft.Outlook	Microsoft Outlook	Outlook	Hide Outlook	⌘H	menu
+com.microsoft.Outlook	Microsoft Outlook	Outlook	Hide Others	⌥⌘H	menu
+com.microsoft.Outlook	Microsoft Outlook	Outlook	Quit Outlook	⌘Q	menu
+com.microsoft.Outlook	Microsoft Outlook	File › New	Mail	⌘N	menu
+com.microsoft.Outlook	Microsoft Outlook	File › New	Mail	⌥⌘N	menu
+com.microsoft.Outlook	Microsoft Outlook	File › New	Folder	⇧⌘N	menu
+com.microsoft.Outlook	Microsoft Outlook	File › New	Folder At This Level	⌥⇧⌘N	menu
+com.microsoft.Outlook	Microsoft Outlook	File › Open	Open Attachments	⌘O	menu
+com.microsoft.Outlook	Microsoft Outlook	File	Close	⌘W	menu
+com.microsoft.Outlook	Microsoft Outlook	File	Close All	⌥⌘W	menu
+com.microsoft.Outlook	Microsoft Outlook	File	Save	⌘S	menu
+com.microsoft.Outlook	Microsoft Outlook	File	Save As...	⇧⌘S	menu
+com.microsoft.Outlook	Microsoft Outlook	File	Print...	⌘P	menu
+com.microsoft.Outlook	Microsoft Outlook	File › Folder	Go to Folder...	⌃G	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit	Undo	⌘Z	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit	Redo	⇧⌘Z	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit	Cut	⌘X	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit	Copy	⌘C	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit	Paste	⌘V	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit	Paste and Match Style	⌥⇧⌘V	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit	Select All	⌘A	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit	Delete	⌘⌫	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit	Permanently Delete	⇧⌘⌫	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit	Change Case	⌥⌘C	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit	Emoji & Symbols	fnE	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit › Find	Outlook Items Search	⇧⌘F	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit › Find	Advanced Search...	⌥⌘F	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit › Find	Find...	⌘F	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit › Find	Find Next	⌘G	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit › Find	Find Previous	⇧⌘G	menu
+com.microsoft.Outlook	Microsoft Outlook	Edit › Spelling and Grammar	Editor	⌘:	menu
+com.microsoft.Outlook	Microsoft Outlook	View › Go To	People	⌘4	menu
+com.microsoft.teams2	Microsoft Teams	Microsoft Teams	Settings…	⌘,	menu
+com.microsoft.teams2	Microsoft Teams	Microsoft Teams	Hide Microsoft Teams	⌘H	menu
+com.microsoft.teams2	Microsoft Teams	Microsoft Teams	Hide Others	⌥⌘H	menu
+com.microsoft.teams2	Microsoft Teams	Microsoft Teams	Quit Microsoft Teams	⌘Q	menu
+com.microsoft.teams2	Microsoft Teams	Microsoft Teams	Quit and Keep Windows	⌥⌘Q	menu
+com.microsoft.teams2	Microsoft Teams	Edit	Undo	⌘Z	menu
+com.microsoft.teams2	Microsoft Teams	Edit	Redo	⇧⌘Z	menu
+com.microsoft.teams2	Microsoft Teams	Edit	Cut	⌘X	menu
+com.microsoft.teams2	Microsoft Teams	Edit	Copy	⌘C	menu
+com.microsoft.teams2	Microsoft Teams	Edit	Paste	⌘V	menu
+com.microsoft.teams2	Microsoft Teams	Edit	Paste and Match Style	⌥⇧⌘V	menu
+com.microsoft.teams2	Microsoft Teams	Edit	Select All	⌘A	menu
+com.microsoft.teams2	Microsoft Teams	Edit	Start Dictation	🎤	menu
+com.microsoft.teams2	Microsoft Teams	Edit	Emoji & Symbols	fnE	menu
+com.microsoft.teams2	Microsoft Teams	View	Actual Size	⌘0	menu
+com.microsoft.teams2	Microsoft Teams	View	Zoom In	⌘+	menu
+com.microsoft.teams2	Microsoft Teams	View	Zoom Out	⌘-	menu
+com.microsoft.teams2	Microsoft Teams	View	Enter Full Screen	fnF	menu
+com.microsoft.teams2	Microsoft Teams	Window	Close	⌘W	menu
+com.microsoft.teams2	Microsoft Teams	Window	Fill	fn⌃F	menu
+com.microsoft.teams2	Microsoft Teams	Window	Center	fn⌃C	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Left	fn⌃←	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Right	fn⌃→	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Top	fn⌃↑	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Bottom	fn⌃↓	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Left & Right	fn⌃⇧←	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Left & Quarters	fn⌃⌥⇧←	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Right & Left	fn⌃⇧→	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Right & Quarters	fn⌃⌥⇧→	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Top & Bottom	fn⌃⇧↑	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Top & Quarters	fn⌃⌥⇧↑	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Bottom & Top	fn⌃⇧↓	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Bottom & Quarters	fn⌃⌥⇧↓	menu
+com.microsoft.teams2	Microsoft Teams	Window › Move & Resize	Return to Previous Size	fn⌃R	menu
+com.microsoft.teams2	Microsoft Teams	App shortcuts	New Chat	⌘N	default
+com.microsoft.teams2	Microsoft Teams	App shortcuts	Search	⌘E	default
+com.microsoft.teams2	Microsoft Teams	App shortcuts	Keyboard Shortcuts	⌘.	default
+com.microsoft.teams2	Microsoft Teams	App shortcuts	Find in Chat	⌘F	default
+com.microsoft.teams2	Microsoft Teams	App shortcuts	Open Filter	⇧⌘F	default
+com.microsoft.teams2	Microsoft Teams	App shortcuts	Back	⌘[	default
+com.microsoft.teams2	Microsoft Teams	App shortcuts	Forward	⌘]	default
+com.microsoft.teams2	Microsoft Teams	App shortcuts	Toggle Mute	⇧⌘M	default
+com.microsoft.teams2	Microsoft Teams	App shortcuts	Toggle Camera	⇧⌘O	default
+com.microsoft.teams2	Microsoft Teams	App shortcuts	Raise or Lower Hand	⇧⌘K	default
+com.microsoft.teams2	Microsoft Teams	App shortcuts	Share Content	⇧⌘E	default
+com.microsoft.teams2	Microsoft Teams	App shortcuts	Leave Call	⇧⌘H	default
+com.apple.Preview	Preview	Preview	Settings…	⌘,	menu
+com.apple.Preview	Preview	Preview	Hide Preview	⌘H	menu
+com.apple.Preview	Preview	Preview	Hide Others	⌥⌘H	menu
+com.apple.Preview	Preview	Preview	Quit Preview	⌘Q	menu
+com.apple.Preview	Preview	Preview	Quit and Keep Windows	⌥⌘Q	menu
+com.apple.Preview	Preview	File	New from Clipboard	⌘N	menu
+com.apple.Preview	Preview	File	Open…	⌘O	menu
+com.apple.Preview	Preview	File	Close Window	⌘W	menu
+com.apple.Preview	Preview	File	Close All	⌥⌘W	menu
+com.apple.Preview	Preview	File	Close Selected PDF Document	⇧⌘W	menu
+com.apple.Preview	Preview	File	Save	⌘S	menu
+com.apple.Preview	Preview	File	Save As…	⌥⇧⌘S	menu
+com.apple.Preview	Preview	File	Duplicate	⇧⌘S	menu
+com.apple.Preview	Preview	File	Print…	⌘P	menu
+com.apple.Preview	Preview	Edit	Undo	⌘Z	menu
+com.apple.Preview	Preview	Edit	Redo	⇧⌘Z	menu
+com.apple.Preview	Preview	Edit	Cut	⌘X	menu
+com.apple.Preview	Preview	Edit	Copy	⌘C	menu
+com.apple.Preview	Preview	Edit	Paste	⌘V	menu
+com.apple.Preview	Preview	Edit	Select All	⌘A	menu
+com.apple.Preview	Preview	Edit	Invert Selection	⇧⌘I	menu
+com.apple.Preview	Preview	Edit	Move Selected PDF Document to Trash	⌘⌫	menu
+com.apple.Preview	Preview	Edit › Find	Find…	⌘F	menu
+com.apple.Preview	Preview	Edit › Find	Find Next	⌘G	menu
+com.apple.Preview	Preview	Edit › Find	Find Previous	⇧⌘G	menu
+com.apple.Preview	Preview	Edit › Find	Use Selection for Find	⌘E	menu
+com.apple.Preview	Preview	Edit › Find	Jump to Selection	⌘J	menu
+com.apple.Preview	Preview	Edit › Spelling and Grammar	Show Spelling and Grammar	⌘:	menu
+com.apple.Preview	Preview	Edit › Spelling and Grammar	Check Document Now	⌘;	menu
+com.apple.Preview	Preview	Edit	Emoji & Symbols	fnE	menu
+com.apple.Preview	Preview	View	Show All Tabs	⇧⌘\	menu
+com.apple.Preview	Preview	View	Hide Sidebar	⌥⌘1	menu
+com.apple.Preview	Preview	View	Thumbnails	⌥⌘2	menu
+com.apple.Preview	Preview	View	Table of Contents	⌥⌘3	menu
+com.apple.Preview	Preview	View	Highlights and Notes	⌥⌘4	menu
+com.apple.Preview	Preview	View	Contact Sheet	⌥⌘6	menu
+com.apple.Preview	Preview	View	Continuous Scroll	⌘1	menu
+com.apple.Preview	Preview	View	Single Page	⌘2	menu
+com.apple.Preview	Preview	View	Two Pages	⌘3	menu
+com.apple.Preview	Preview	View	Show Image Background	⌥⌘B	menu
+com.apple.Preview	Preview	View	Actual Size	⌘0	menu
+com.apple.Preview	Preview	View	Actual Size on All	⌥⌘0	menu
+com.apple.Preview	Preview	View	Zoom to Fit	⌘9	menu
+com.apple.Preview	Preview	View	Zoom All to Fit	⌥⌘9	menu
+com.apple.Preview	Preview	View	Zoom In	⌘+	menu
+com.apple.Preview	Preview	View	Zoom All In	⌥⌘+	menu
+com.apple.Preview	Preview	View	Zoom Out	⌘-	menu
+com.apple.Preview	Preview	View	Zoom All Out	⌥⌘-	menu
+com.apple.Preview	Preview	View	Zoom to Selection	⌘*	menu
+com.apple.Preview	Preview	View	Show Markup Toolbar	⇧⌘A	menu
+com.apple.Preview	Preview	View	Hide Toolbar	⌥⌘T	menu
+com.apple.Preview	Preview	View	Slideshow	⇧⌘F	menu
+com.apple.Preview	Preview	View	Enter Full Screen	fnF	menu
+com.apple.Preview	Preview	Go	Up	⇞	menu
+com.apple.Preview	Preview	Go	Previous Document	⌥⇞	menu
+com.apple.Preview	Preview	Go	Down	⇟	menu
+com.apple.Preview	Preview	Go	Next Document	⌥⇟	menu
+com.apple.Preview	Preview	Go	Previous Item	⌥↑	menu
+com.apple.Preview	Preview	Go	Next Item	⌥↓	menu
+com.apple.Preview	Preview	Go	Go to Page…	⌥⌘G	menu
+com.apple.Preview	Preview	Go	Back	⌘[	menu
+com.apple.Preview	Preview	Go	Forward	⌘]	menu
+com.apple.Preview	Preview	Tools	Show Inspector	⌘I	menu
+com.apple.Preview	Preview	Tools	Show Magnifier	`	menu
+com.apple.Preview	Preview	Tools › Annotate	Highlight Text	⌃⌘H	menu
+com.apple.Preview	Preview	Tools › Annotate	Underline Text	⌃⌘U	menu
+com.apple.Preview	Preview	Tools › Annotate	Strike Through Text	⌃⌘S	menu
+com.apple.Preview	Preview	Tools › Annotate	Rectangle	⌃⌘R	menu
+com.apple.Preview	Preview	Tools › Annotate	Oval	⌃⌘O	menu
+com.apple.Preview	Preview	Tools › Annotate	Line	⌃⌘I	menu
+com.apple.Preview	Preview	Tools › Annotate	Arrow	⌃⌘A	menu
+com.apple.Preview	Preview	Tools › Annotate	Text	⌃⌘T	menu
+com.apple.Preview	Preview	Tools › Annotate	Loupe	⌃⌘L	menu
+com.apple.Preview	Preview	Tools › Annotate	Note	⌃⌘N	menu
+com.apple.Preview	Preview	Tools	Add Bookmark	⌘D	menu
+com.apple.Preview	Preview	Tools	Rotate Left	⌘L	menu
+com.apple.Preview	Preview	Tools	Rotate Right	⌘R	menu
+com.apple.Preview	Preview	Tools	Crop	⌘K	menu
+com.apple.Preview	Preview	Tools	Remove Background	⇧⌘K	menu
+com.apple.Preview	Preview	Window	Fill	fn⌃F	menu
+com.apple.Preview	Preview	Window	Center	fn⌃C	menu
+com.apple.Preview	Preview	Window › Move & Resize	Left	fn⌃←	menu
+com.apple.Preview	Preview	Window › Move & Resize	Right	fn⌃→	menu
+com.apple.Preview	Preview	Window › Move & Resize	Top	fn⌃↑	menu
+com.apple.Preview	Preview	Window › Move & Resize	Bottom	fn⌃↓	menu
+com.apple.Preview	Preview	Window › Move & Resize	Left & Right	fn⌃⇧←	menu
+com.apple.Preview	Preview	Window › Move & Resize	Left & Quarters	fn⌃⌥⇧←	menu
+com.apple.Preview	Preview	Window › Move & Resize	Right & Left	fn⌃⇧→	menu
+com.apple.Preview	Preview	Window › Move & Resize	Right & Quarters	fn⌃⌥⇧→	menu
+com.apple.Preview	Preview	Window › Move & Resize	Top & Bottom	fn⌃⇧↑	menu
+com.apple.Preview	Preview	Window › Move & Resize	Top & Quarters	fn⌃⌥⇧↑	menu
+com.apple.Preview	Preview	Window › Move & Resize	Bottom & Top	fn⌃⇧↓	menu
+com.apple.Preview	Preview	Window › Move & Resize	Bottom & Quarters	fn⌃⌥⇧↓	menu
+com.apple.Preview	Preview	Window › Move & Resize	Return to Previous Size	fn⌃R	menu
+com.apple.Preview	Preview	Window	Show Previous Tab	⌃⇧⇥	menu
+com.apple.Preview	Preview	Window	Show Next Tab	⌃⇥	menu
+com.apple.Preview	Preview	View	Bookmarks	⌥⌘5	menu
+io.tailscale.ipn.macos	Tailscale	Tailscale	Settings…	⌘,	menu
+io.tailscale.ipn.macos	Tailscale	Tailscale	Hide Tailscale	⌘H	menu
+io.tailscale.ipn.macos	Tailscale	Tailscale	Hide Others	⌥⌘H	menu
+io.tailscale.ipn.macos	Tailscale	Tailscale	Close Window	⌘W	menu
+io.tailscale.ipn.macos	Tailscale	Tailscale	Quit Tailscale	⌘Q	menu
+io.tailscale.ipn.macos	Tailscale	Edit	Undo	⌘Z	menu
+io.tailscale.ipn.macos	Tailscale	Edit	Redo	⇧⌘Z	menu
+io.tailscale.ipn.macos	Tailscale	Edit	Cut	⌘X	menu
+io.tailscale.ipn.macos	Tailscale	Edit	Copy	⌘C	menu
+io.tailscale.ipn.macos	Tailscale	Edit	Paste	⌘V	menu
+io.tailscale.ipn.macos	Tailscale	Edit	Delete	⌘⌫	menu
+io.tailscale.ipn.macos	Tailscale	Edit	Select All	⌘A	menu
+io.tailscale.ipn.macos	Tailscale	Edit	Emoji & Symbols	fnE	menu
+io.tailscale.ipn.macos	Tailscale	Navigate	Back	⌘[	menu
+io.tailscale.ipn.macos	Tailscale	Navigate	Forward	⌘]	menu
+io.tailscale.ipn.macos	Tailscale	Navigate	Devices	⌘1	menu
+io.tailscale.ipn.macos	Tailscale	Navigate	Exit Nodes	⌘2	menu
+io.tailscale.ipn.macos	Tailscale	Window	Fill	fn⌃F	menu
+io.tailscale.ipn.macos	Tailscale	Window	Center	fn⌃C	menu
+io.tailscale.ipn.macos	Tailscale	Window	Enter Full Screen	fnF	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Left	fn⌃←	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Right	fn⌃→	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Top	fn⌃↑	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Bottom	fn⌃↓	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Left & Right	fn⌃⇧←	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Left & Quarters	fn⌃⌥⇧←	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Right & Left	fn⌃⇧→	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Right & Quarters	fn⌃⌥⇧→	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Top & Bottom	fn⌃⇧↑	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Top & Quarters	fn⌃⌥⇧↑	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Bottom & Top	fn⌃⇧↓	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Bottom & Quarters	fn⌃⌥⇧↓	menu
+io.tailscale.ipn.macos	Tailscale	Window › Move & Resize	Return to Previous Size	fn⌃R	menu
+io.tailscale.ipn.macos	Tailscale	Window	Toggle Mini Player	⌥⌘W	menu
+io.tailscale.ipn.macos	Tailscale	Window	Minimize All	⌘M	menu
+io.tailscale.ipn.macos	Tailscale	Navigate	Services	⌘3	menu
+com.apple.Terminal	Terminal	Terminal	Settings…	⌘,	menu
+com.apple.Terminal	Terminal	Terminal	Hide Terminal	⌘H	menu
+com.apple.Terminal	Terminal	Terminal	Hide Others	⌥⌘H	menu
+com.apple.Terminal	Terminal	Terminal	Quit Terminal	⌘Q	menu
+com.apple.Terminal	Terminal	Terminal	Quit and Keep Windows	⌥⌘Q	menu
+com.apple.Terminal	Terminal	Shell › New Window	New Window	⌘N	menu
+com.apple.Terminal	Terminal	Shell › New Window	New Window with Same Command	⌃⌘N	menu
+com.apple.Terminal	Terminal	Shell › New Tab	New Tab	⌘T	menu
+com.apple.Terminal	Terminal	Shell › New Tab	New Tab with Same Command	⌃⌘T	menu
+com.apple.Terminal	Terminal	Shell	New Command…	⇧⌘N	menu
+com.apple.Terminal	Terminal	Shell	New Remote Connection…	⇧⌘K	menu
+com.apple.Terminal	Terminal	Shell	Open…	⌘O	menu
+com.apple.Terminal	Terminal	Shell	Close Window	⌘W	menu
+com.apple.Terminal	Terminal	Shell	Close All	⌥⌘W	menu
+com.apple.Terminal	Terminal	Shell	Export Text As…	⌘S	menu
+com.apple.Terminal	Terminal	Shell	Export Selected Text As…	⇧⌘S	menu
+com.apple.Terminal	Terminal	Shell	Show Inspector	⌘I	menu
+com.apple.Terminal	Terminal	Shell	Edit Title	⇧⌘I	menu
+com.apple.Terminal	Terminal	Shell	Edit Background Color	⌥⌘I	menu
+com.apple.Terminal	Terminal	Shell	Reset	⌥⌘R	menu
+com.apple.Terminal	Terminal	Shell	Hard Reset	⌃⌥⌘R	menu
+com.apple.Terminal	Terminal	Shell	Print Selection…	⌥⌘P	menu
+com.apple.Terminal	Terminal	Shell	Print…	⌘P	menu
+com.apple.Terminal	Terminal	Edit	Undo	⌘Z	menu
+com.apple.Terminal	Terminal	Edit	Redo	⇧⌘Z	menu
+com.apple.Terminal	Terminal	Edit	Cut	⌘X	menu
+com.apple.Terminal	Terminal	Edit	Copy	⌘C	menu
+com.apple.Terminal	Terminal	Edit › Copy Special	Copy Without Background Color	⌃⇧⌘C	menu
+com.apple.Terminal	Terminal	Edit › Copy Special	Copy Plain Text	⌥⇧⌘C	menu
+com.apple.Terminal	Terminal	Edit	Paste	⌘V	menu
+com.apple.Terminal	Terminal	Edit	Paste Escaped Text	⌃⌘V	menu
+com.apple.Terminal	Terminal	Edit	Paste Selection	⇧⌘V	menu
+com.apple.Terminal	Terminal	Edit	Paste Escaped Selection	⌃⇧⌘V	menu
+com.apple.Terminal	Terminal	Edit	Select All	⌘A	menu
+com.apple.Terminal	Terminal	Edit	Select Between Marks	⇧⌘A	menu
+com.apple.Terminal	Terminal	Edit › Marks	Mark Line and Send Return	⌘↩	menu
+com.apple.Terminal	Terminal	Edit › Marks	Send Return Without Marking	⇧⌘↩	menu
+com.apple.Terminal	Terminal	Edit › Marks	Mark	⌘U	menu
+com.apple.Terminal	Terminal	Edit › Marks	Mark as Bookmark	⌥⌘U	menu
+com.apple.Terminal	Terminal	Edit › Marks	Unmark	⇧⌘U	menu
+com.apple.Terminal	Terminal	Edit › Navigate	Jump to Previous Mark	⌘↑	menu
+com.apple.Terminal	Terminal	Edit › Navigate	Select to Previous Mark	⇧⌘↑	menu
+com.apple.Terminal	Terminal	Edit › Navigate	Jump to Next Mark	⌘↓	menu
+com.apple.Terminal	Terminal	Edit › Navigate	Select to Next Mark	⇧⌘↓	menu
+com.apple.Terminal	Terminal	Edit › Navigate	Jump to Previous Bookmark	⌥⌘↑	menu
+com.apple.Terminal	Terminal	Edit › Navigate	Select to Previous Bookmark	⌥⇧⌘↑	menu
+com.apple.Terminal	Terminal	Edit › Navigate	Jump to Next Bookmark	⌥⌘↓	menu
+com.apple.Terminal	Terminal	Edit › Navigate	Select to Next Bookmark	⌥⇧⌘↓	menu
+com.apple.Terminal	Terminal	Edit	Clear to Previous Mark	⌘L	menu
+com.apple.Terminal	Terminal	Edit	Clear to Previous Bookmark	⌥⌘L	menu
+com.apple.Terminal	Terminal	Edit	Clear to Start	⌘K	menu
+com.apple.Terminal	Terminal	Edit	Clear Scrollback	⌥⌘K	menu
+com.apple.Terminal	Terminal	Edit	Clear Screen	⌃⌘L	menu
+com.apple.Terminal	Terminal	Edit	Fill Screen	⌃⌥⌘L	menu
+com.apple.Terminal	Terminal	Edit › Find	Find…	⌘F	menu
+com.apple.Terminal	Terminal	Edit › Find	Find Next	⌘G	menu
+com.apple.Terminal	Terminal	Edit › Find	Find Previous	⇧⌘G	menu
+com.apple.Terminal	Terminal	Edit › Find	Hide Find Bar	⇧⌘F	menu
+com.apple.Terminal	Terminal	Edit › Find	Use Selection for Find	⌘E	menu
+com.apple.Terminal	Terminal	Edit › Find	Jump to Selection	⌘J	menu
+com.apple.Terminal	Terminal	Edit	Show Colors	⇧⌘C	menu
+com.apple.Terminal	Terminal	Edit	Use Option as Meta Key	⌥⌘O	menu
+com.apple.Terminal	Terminal	Edit	Num Lock	⌘⌧	menu
+com.apple.Terminal	Terminal	Edit	Start Dictation	🎤	menu
+com.apple.Terminal	Terminal	Edit	Emoji & Symbols	fnE	menu
+com.apple.Terminal	Terminal	View	Show All Tabs	⇧⌘\	menu
+com.apple.Terminal	Terminal	View	Hide Tab Bar	⇧⌘T	menu
+com.apple.Terminal	Terminal	View	Show Alternate Screen	⇧⌘⇟	menu
+com.apple.Terminal	Terminal	View	Hide Alternate Screen	⇧⌘⇞	menu
+com.apple.Terminal	Terminal	View	Allow Mouse Reporting	⌘R	menu
+com.apple.Terminal	Terminal	View	Split Pane	⌘D	menu
+com.apple.Terminal	Terminal	View	Close Split Pane	⇧⌘D	menu
+com.apple.Terminal	Terminal	View	Default Font Size	⌘0	menu
+com.apple.Terminal	Terminal	View	Bigger	⌘+	menu
+com.apple.Terminal	Terminal	View	Smaller	⌘-	menu
+com.apple.Terminal	Terminal	View	Scroll to Top	⌘↖	menu
+com.apple.Terminal	Terminal	View	Scroll to Bottom	⌘↘	menu
+com.apple.Terminal	Terminal	View	Page Up	⌘⇞	menu
+com.apple.Terminal	Terminal	View	Page Down	⌘⇟	menu
+com.apple.Terminal	Terminal	View	Line Up	⌥⌘⇞	menu
+com.apple.Terminal	Terminal	View	Line Down	⌥⌘⇟	menu
+com.apple.Terminal	Terminal	View	Enter Full Screen	fnF	menu
+com.apple.Terminal	Terminal	Window	Fill	fn⌃F	menu
+com.apple.Terminal	Terminal	Window	Center	fn⌃C	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Left	fn⌃←	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Right	fn⌃→	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Top	fn⌃↑	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Bottom	fn⌃↓	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Left & Right	fn⌃⇧←	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Left & Quarters	fn⌃⌥⇧←	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Right & Left	fn⌃⇧→	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Right & Quarters	fn⌃⌥⇧→	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Top & Bottom	fn⌃⇧↑	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Top & Quarters	fn⌃⌥⇧↑	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Bottom & Top	fn⌃⇧↓	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Bottom & Quarters	fn⌃⌥⇧↓	menu
+com.apple.Terminal	Terminal	Window › Move & Resize	Return to Previous Size	fn⌃R	menu
+com.apple.Terminal	Terminal	Window	Cycle Through Windows	⌘`	menu
+com.apple.Terminal	Terminal	Window	Show Previous Tab	⌃⇧⇥	menu
+com.apple.Terminal	Terminal	Window	Show Next Tab	⌃⇥	menu
+com.apple.Terminal	Terminal	Help	Open man Page for Selection	⌃⌘?	menu
+com.apple.Terminal	Terminal	Help	Search man Page Index for Selection	⌃⌥⌘/	menu
+com.apple.Terminal	Terminal	Edit › Bookmarks	Insert Bookmark	⇧⌘M	menu
+com.apple.Terminal	Terminal	Edit › Bookmarks	Insert Bookmark with Name…	⌥⇧⌘M	menu

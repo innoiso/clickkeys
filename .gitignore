@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+.swiftpm/
+*.xcuserstate
+config.json
+*.private.json
+*.local.json
+Local/
+*.app/
+*.zip
+*.dSYM/
+.env
+.env.*
+*.p12
+*.mobileprovision
